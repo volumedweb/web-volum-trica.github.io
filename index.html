@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title> Métodos Anticonceptivos </title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= MENÚ LATERAL (AHORA AFUERA DEL WRAP) ================= -->
+  <!-- Al estar afuera, ocupará el espacio negro de la izquierda sin tapar la presentación -->
+  <aside id="sidebar">
+    <div class="sidebar-header">
+      <h3>Diapositivas</h3>
+      <button id="closeMenuBtn" title="Cerrar">&times;</button>
+    </div>
+    <div id="thumbList"></div>
+  </aside>
+
+  <!-- ================= CONTENEDOR PRINCIPAL (EL ÁLBUM) ================= -->
+  <div id="wrap">
+    
+    <!-- CONTROLES GLOBALES -->
+    <div id="progress"></div>
+    <div id="counter">1 / 20</div>
+    
+    <!-- BOTÓN: Abrir/Cerrar Menú Lateral -->
+    <button id="menuBtn" title="Ver Diapositivas">
+      <svg viewBox="0 0 24 24">
+        <path d="M3 12h18M3 6h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+    
+    <!-- BOTÓN: Cambiar Tema Oscuro/Claro -->
+    <button id="themeBtn" title="Cambiar modo (Enter / Click)" tabindex="0">
+      <svg id="themeIco" viewBox="0 0 24 24">
+        <path d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m12.728 0l-.707-.707M6.343 6.343l-.707-.707M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10z"/>
+      </svg>
+    </button>
+
+    <!-- BOTÓN: Pantalla Completa -->
+    <button id="fsBtn" title="Pantalla completa (F)">
+      <svg id="fsIco" viewBox="0 0 24 24">
+        <path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/>
+      </svg>
+    </button>
+    
+    <!-- BOTONES: Flechas de navegación -->
+    <button class="nav off" id="pv">&#8592;</button>
+    <button class="nav" id="nx">&#8594;</button>
+
+    <!-- ================= DIAPOSITIVA 1: Portada ================= -->
+    <div class="sl act" data-i="0">
+      <div class="bg t-bg1"></div>
+      <div class="sc cc">
+        <h1 class="t1">La Epidemia <span class="ar">Silenciosa</span></h1>
+        <p class="sub">La dura realidad de las ITS y los embarazos no planificados.<br>Es hora de hablar con la verdad.</p>
+      </div>
+    </div>
+
+    <!-- ================= DIAPOSITIVA 2: Estadísticas Globales ================= -->
+    <div class="sl" data-i="1">
+      <div class="bg t-bg2"></div>
+      <div class="sc">
+        <h2 class="t2">La Realidad en <span class="ar">Números</span></h2>
+        <div class="sg">
+          <div class="sc2"><div class="sn r">1<br>Millón</div><p>De Infecciones de Transmisión Sexual (ITS) curables se adquieren CADA DÍA.</p></div>
+          <div class="sc2"><div class="sn r">374 M</div><p>De nuevos casos anuales (Clamidia, Gonorrea, Sífilis, Tricomoniasis).</p></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= DIAPOSITIVA 3: El Costo Humano ================= -->
+    <div class="sl" data-i="2">
+      <div class="bg t-bg1"></div>
+      <div class="sc sp">
+        <div class="st">
+          <h2 class="t2">El Costo <span class="ar">Invisible</span></h2>
+          <p>Detrás de cada estadística hay jóvenes enfrentando diagnósticos difíciles, estigma social y consecuencias de salud a largo plazo.</p>
+          <p>Las ITS no tratadas pueden provocar infertilidad, complicaciones en el embarazo y un mayor riesgo de contraer el VIH.</p>
+        </div>
+        <div class="sv"><div style="font-size:9rem; opacity:.2" class="icon-glyph">👤</div></div>
+      </div>
+    </div>
+
+    <!-- ================= DIAPOSITIVA 4: Datos de Embarazos ================= -->
+    <div class="sl" data-i="3">
+      <div class="bg t-bg3"></div>
+      <div class="sc">
+        <h2 class="t2">Embarazos No <span class="ar">Planificados</span></h2>
+        <div class="sg">
+          <div class="sc2"><div class="sn r">121 M</div><p>De embarazos no intencionales ocurren cada año a nivel mundial.</p></div>
+          <div class="sc2"><div class="sn r">50%</div><p>Casi la mitad de todos los embarazos en el mundo no son planificados.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= DIAPOSITIVA 5: Cita de la OMS ================= -->
+    <div class="sl" data-i="4">
+      <div class="bg t-bg1"></div>
+      <div class="sc cc">
+        <div class="qb">
+          <span class="qm">"</span>
+          <blockquote>La ignorancia es el principal factor de riesgo. La información y el acceso son nuestra mejor defensa.</blockquote>
+          <cite>— Organización Mundial de la Salud (OMS)</cite>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= DIAPOSITIVA 6: Introducción a Prevención ================= -->
+    <div class="sl" data-i="5">
+      <div class="bg t-bg-light"></div>
+      <div class="sc cc">
+        <h2 class="t2">De la Alerta a la <span class="ab">Prevención</span></h2>
+        <div class="div"></div>
+        <p class="lead">Conocer las herramientas disponibles te permite tomar el control de tu cuerpo, tu salud y tu futuro.</p>
+      </div>
+    </div>
+
+    <!-- ================= DIAPOSITIVA 7: Conceptos de Métodos ================= -->
+    <div class="sl" data-i="6">
+      <div class="bg t-bg-light"></div>
+      <div class="sc">
+        <h2 class="t2">¿Qué son los Métodos <span class="ab">Anticonceptivos</span>?</h2>
+        <div class="g3">
+          <div class="ic"><div class="ei">🛡️</div><h3>Defensa de Salud</h3><p>Ciertos métodos son la única barrera física que previene el contagio de virus y bacterias durante el acto sexual.</p></div>
+          <div class="ic"><div class="ei">👶</div><h3>Planificación</h3><p>Permiten decidir de manera consciente e informada si deseas tener hijos, en qué momento y cuántos.</p></div>
+          <div class="ic"><div class="ei">❤️</div><h3>Autonomía</h3><p>Otorgan a mujeres y hombres el control sobre su propio cuerpo y su proyecto de vida a largo plazo.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= DIAPOSITIVA 8: Doble Protección ================= -->
+    <div class="sl" data-i="7">
+      <div class="bg t-bg-light"></div>
+      <div class="sc">
+        <h2 class="t2">La Estrategia de <span class="ab">Doble Protección</span></h2>
+        <div class="fl">
+          <div class="fi"><span class="fei">📋</span><div><strong>¿En qué consiste?</strong> Es el uso simultáneo de un método de barrera (condón) junto con un método altamente efectivo contra el embarazo (pastillas, DIU, implante).</div></div>
+          <div class="fi"><span class="fei">✅</span><div><strong>Máxima Seguridad:</strong> Cubres ambos frentes. El condón evita las ITS, mientras el otro garantiza casi un 100% de eficacia anticonceptiva.</div></div>
+          <div class="fi"><span class="fei">🧘</span><div><strong>Tranquilidad Mental:</strong> Elimina la ansiedad y permite disfrutar de una sexualidad responsable y segura.</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= DIAPOSITIVA 9: Título Métodos Barrera ================= -->
+    <div class="sl" data-i="8">
+      <div class="bg t-bg-light"></div>
+      <div class="sc cc">
+        <h2 class="t2">El Escudo Principal:<br><span class="ab">Métodos de Barrera</span></h2>
+        <div class="div"></div>
+        <p class="lead">Los únicos métodos capaces de protegerte contra las Infecciones de Transmisión Sexual (ITS) y el VIH.</p>
+      </div>
+    </div>
+
+    <!-- ================= DIAPOSITIVA 10: Condón Masculino ================= -->
+    <div class="sl" data-i="9">
+      <div class="bg t-bg-light"></div>
+      <div class="sc sp">
+        <div class="st">
+          <h2 class="t2">Condón <span class="ab">Masculino</span></h2>
+          <p>Funda de látex, poliuretano o poliisopreno que se coloca sobre el pene erecto antes de cualquier contacto sexual.</p>
+          <ul class="ul">
+            <li><strong>ITS:</strong> Excelente protección.</li>
+            <li><strong>Embarazo:</strong> 98% de eficacia con uso perfecto (87% uso típico).</li>
+            <li><strong>Clave:</strong> Uno nuevo por relación, desde el inicio hasta el final.</li>
+          </ul>
+        </div>
+        <div class="sv"><div class="ec"><div class="be">🩺</div><div class="eb">98%</div><p class="bl">Eficacia perfecta</p></div></div>
+      </div>
+    </div>
+
+    <!-- ================= DIAPOSITIVA 11: Condón Femenino ================= -->
+    <div class="sl" data-i="10">
+      <div class="bg t-bg-light"></div>
+      <div class="sc sp">
+        <div class="st">
+          <h2 class="t2">Condón <span class="ab">Interno (Femenino)</span></h2>
+          <p>Funda holgada con dos anillos que se inserta en la vagina (o ano). Brinda mayor autonomía a la persona receptora.</p>
+          <ul class="ul">
+            <li><strong>Ventaja:</strong> Cubre mayor área vulvar, mejor contra herpes o VPH.</li>
+            <li><strong>Comodidad:</strong> Puede colocarse horas antes del acto sexual.</li>
+            <li><strong>Material:</strong> Libre de látex (nitrilo), ideal para alérgicos.</li>
+          </ul>
+        </div>
+        <div class="sv"><div class="ec"><div class="be">♀️</div><div class="eb bb">95%</div><p class="bl">Eficacia perfecta</p></div></div>
+      </div>
+    </div>
+
+    <!-- ================= DIAPOSITIVA 12: Título Hormonales ================= -->
+    <div class="sl" data-i="11">
+      <div class="bg t-bg-light"></div>
+      <div class="sc cc">
+        <h2 class="t2">Opciones para la Mujer:<br><span class="ab">Hormonales de Corto Plazo</span></h2>
+        <div class="div"></div>
+        <p class="lead">Métodos que requieren disciplina diaria, semanal o mensual. Muy efectivos para prevenir embarazos, pero nulos contra ITS.</p>
+      </div>
+    </div>
+
+    <!-- ================= DIAPOSITIVA 13: Pastillas, Parche, Anillo ================= -->
+    <div class="sl" data-i="12">
+      <div class="bg t-bg-light"></div>
+      <div class="sc">
+        <h2 class="t2">Métodos de <span class="ab">Uso Regular</span></h2>
+        <div class="g3">
+          <div class="ic"><div class="ei">💊</div><h3>Píldora (Diaria)</h3><p>Requiere tomarse todos los días a la misma hora para mantener su eficacia del 99%.</p></div>
+          <div class="ic"><div class="ei">🩹</div><h3>Parche (Semanal)</h3><p>Se adhiere a la piel y libera hormonas. Se cambia una vez por semana durante 3 semanas.</p></div>
+          <div class="ic"><div class="ei">💍</div><h3>Anillo (Mensual)</h3><p>Anillo flexible insertado en la vagina que libera hormonas. Permanece allí por 3 semanas.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= DIAPOSITIVA 14: Eficacia Hormonal ================= -->
+    <div class="sl" data-i="13">
+      <div class="bg t-bg-light"></div>
+      <div class="sc">
+        <h2 class="t2">La Limitación <span class="ab">Hormonal</span></h2>
+        <div class="sg">
+          <div class="sc2 lc"><div class="sn b">99%</div><p>De eficacia clínica para PREVENIR UN EMBARAZO (con uso perfecto).</p></div>
+          <div class="sc2 lc"><div class="sn r">0%</div><p>De protección contra Infecciones de Transmisión Sexual (ITS).</p></div>
+        </div>
+        <p class="fn">Por esto, la "Doble Protección" (Condón + Hormonas) es fundamental.</p>
+      </div>
+    </div>
+
+    <!-- ================= DIAPOSITIVA 15: Título LARCs ================= -->
+    <div class="sl" data-i="14">
+      <div class="bg t-bg-light"></div>
+      <div class="sc cc">
+        <h2 class="t2">Opciones para la Mujer:<br><span class="ab">Métodos LARC</span></h2>
+        <div class="div"></div>
+        <p class="lead">Anticonceptivos Reversibles de Larga Duración. Los más efectivos, ya que no dependen de la memoria del usuario.</p>
+      </div>
+    </div>
+
+    <!-- ================= DIAPOSITIVA 16: El DIU ================= -->
+    <div class="sl" data-i="15">
+      <div class="bg t-bg-light"></div>
+      <div class="sc sp">
+        <div class="st">
+          <h2 class="t2">Dispositivo Intrauterino <span class="ab">(DIU)</span></h2>
+          <p>Pequeño dispositivo en forma de "T" que un médico coloca dentro del útero.</p>
+          <ul class="ul">
+            <li><strong>Tipos:</strong> De cobre (sin hormonas) o hormonales (Mirena, Kyleena).</li>
+            <li><strong>Duración:</strong> Protegen entre 3 y 10 años según el modelo.</li>
+            <li><strong>Eficacia:</strong> Superior al 99%. Reversible. No previene ITS.</li>
+          </ul>
+        </div>
+        <div class="sv"><div class="ec"><div class="be">🔬</div><div class="eb bb">&gt;99%</div><p class="bl">3 – 10 años</p></div></div>
+      </div>
+    </div>
+
+    <!-- ================= DIAPOSITIVA 17: Implante Subdérmico ================= -->
+    <div class="sl" data-i="16">
+      <div class="bg t-bg-light"></div>
+      <div class="sc sp">
+        <div class="st">
+          <h2 class="t2">Implante <span class="ab">Subdérmico</span></h2>
+          <p>Una varilla flexible del tamaño de un fósforo que se coloca debajo de la piel del brazo.</p>
+          <ul class="ul">
+            <li><strong>Cómo funciona:</strong> Libera progestina constantemente para evitar la ovulación.</li>
+            <li><strong>Duración:</strong> Altamente efectivo por 3 a 5 años.</li>
+            <li><strong>Comodidad:</strong> Invisible. Al igual que el DIU, requiere condón para ITS.</li>
+          </ul>
+        </div>
+        <div class="sv"><div class="ec"><div class="be">💉</div><div class="eb bb">&gt;99%</div><p class="bl">3 – 5 años</p></div></div>
+      </div>
+    </div>
+
+    <!-- ================= DIAPOSITIVA 18: Título Rol del Hombre ================= -->
+    <div class="sl" data-i="17">
+      <div class="bg t-bg-light"></div>
+      <div class="sc cc">
+        <h2 class="t2">Opciones para el <span class="ab">Hombre</span></h2>
+        <div class="div"></div>
+        <p class="lead">La prevención del embarazo y el cuidado de la salud sexual es una responsabilidad que debe compartirse equitativamente.</p>
+      </div>
+    </div>
+
+    <!-- ================= DIAPOSITIVA 19: Opciones Masculinas ================= -->
+    <div class="sl" data-i="18">
+      <div class="bg t-bg-light"></div>
+      <div class="sc">
+        <h2 class="t2">Responsabilidad <span class="ab">Compartida</span></h2>
+        <div class="g3">
+          <div class="ic"><div class="ei">📦</div><h3>Uso del Condón</h3><p>El hombre debe ser proactivo en la compra, portación y uso correcto del preservativo en todas las relaciones.</p></div>
+          <div class="ic"><div class="ei">✂️</div><h3>Vasectomía</h3><p>Cirugía menor permanente. Eficacia casi del 100% contra embarazo. Nula contra ITS.</p></div>
+          <div class="ic"><div class="ei">🤝</div><h3>Acompañamiento</h3><p>Apoyar a la pareja en consultas ginecológicas, decisiones sobre métodos y cubrir gastos en conjunto.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= DIAPOSITIVA 20: Cierre y Recomendación ================= -->
+    <div class="sl" data-i="19">
+      <div class="bg t-bg-light"></div>
+      <div class="sc cc">
+        <h1 class="t1 bt">Protege tu futuro.</h1>
+        <p class="lead">El mejor método anticonceptivo es aquel que conoces, comprendes y decides usar con un profesional de la salud.</p>
+        <div class="cb">
+          <strong>¿Dudas o Consultas?</strong>
+          <p>Acude a tu centro de salud más cercano.</p>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- FIN #wrap -->
+
+  <script src="script.js"></script>
+</body>
+</html>
